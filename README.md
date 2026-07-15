@@ -19,12 +19,12 @@ Monitor de sistema em background que detecta processos travados (status "Not Res
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/](https://github.com/)Guilhemewew/sistema que não deixar o pc trava.git
+   git clone [https://github.com/](https://github.com/)Guilhemewew/freezer.git
    ```
 
 2. **Entre no diretório:**
    ```bash
-   cd sistema que não deixar o pc trava
+   cd freezer
    ```
 
 ---
